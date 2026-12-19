@@ -21,6 +21,10 @@
 
 [消息协议与 JSON 示例](docs/protocol.md)
 
+## 本地体验
+
+运行 `bash start.sh` 后打开[本单工作台](http://127.0.0.1:4180/studio?agent=11&demo=1&order=11)。从对话整理需求，本人确认三项授权后才发单。右上角 Demo 使用虚拟同学和积分，关闭后登录可用实时订单。在线对话需要配置 OpenDesign，详见运行指南。
+
 ## 使用画面
 
 [![任务卡](docs/screenshots/01.png)](docs/screenshots/01.png) [![同学响应](docs/screenshots/02.png)](docs/screenshots/02.png) [![交接记录](docs/screenshots/03.png)](docs/screenshots/03.png) [![互评](docs/screenshots/04.png)](docs/screenshots/04.png) [![手机端](docs/screenshots/05.png)](docs/screenshots/05.png)
