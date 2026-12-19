@@ -3,7 +3,7 @@
 
 说出想请人帮忙的事，豚豚先找顺路的同学。双方确认时间、地点和积分后，才开始这次互助。
 
-[▶ 在线体验](https://tuntun.citygenius.top/) · [🏠 数命平台总站](https://hub.citygenius.top/) · [演示视频](https://c.wss.ink/f/9sprvo2ocv5)（至 12 月 26 日）
+[▶ 在线体验](https://tuntun.citygenius.top/studio?agent=11&order=11) · [🏠 数命平台总站](https://hub.citygenius.top/) · [演示视频](https://c.wss.ink/f/9sprvo2ocv5)（至 12 月 26 日）
 
 ## 发出请求
 
@@ -20,6 +20,8 @@
 本项目使用虚拟同学和虚拟积分，单笔最多 50 积分，不接入真实支付。
 
 [消息协议与 JSON 示例](docs/protocol.md)
+
+多人同时访问：单独体验请在各自的浏览器中开启 Demo；要协作完成同一笔订单，请关闭 Demo，在不同设备或独立浏览器配置中分别登录求助方和接单方账号，订单进度会实时同步。
 
 ## 本地体验
 
